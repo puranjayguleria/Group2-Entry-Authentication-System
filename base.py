@@ -1,3 +1,4 @@
+import utils.session
 from flask import Flask
 from flask import render_template, url_for, request, redirect
 import webbrowser
